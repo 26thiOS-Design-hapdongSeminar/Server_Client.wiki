@@ -24,19 +24,31 @@
 {
     "status": 200,
     "success": true,
-    "message": "추천클래스 보여주기" 
-    "data": {
-        "classIdx": "1",
-        "name": "나만의 미니멀한 도자기 컵",
-        "img" : " ",
-        "price": "41600",
-        "difficulty": "중",
-        "term": "32일",
-        "category": 공예/도자
-    }
+    "message": "게시글 전체조회 성공",
+    "data": [
+        {
+            "classIdx": "1",
+            "name": "나만의 미니멀한 도자기 컵",
+            "img" : " ",
+            "price": "41600",
+            "difficulty": "중",
+            "term": "32일",
+            "category": "공예/도자"
+        },
+        {
+            "classIdx": "2",
+            "name": "손끝으로 표현하는 은공예, 클래스",
+            "img" : " ",
+            "price": "30500",
+            "difficulty": "하",
+            "term": "14일",
+            "category": "공예/반지",
+            "Like" : "143",
+        },
+    ]
 }      
 
-}
+
 ```
 
 #### ㅤ
