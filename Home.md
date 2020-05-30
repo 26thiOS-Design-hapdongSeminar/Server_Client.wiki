@@ -26,6 +26,7 @@
             "difficulty": "중",
             "term": "32일",
             "category": "공예/도자"
+            "Like" : "200",
         },
         {
             "classIdx": "2",
