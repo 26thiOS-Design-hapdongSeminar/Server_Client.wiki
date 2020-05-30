@@ -16,7 +16,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "게시글 전체조회 성공",
+    "message": "추천 클래스 조회 성공",
     "data": [
         {
             "classIdx": "1",
@@ -24,9 +24,10 @@
             "img" : " ",
             "price": "41600",
             "difficulty": "중",
-            "term": "32일",
-            "category": "공예/도자"
-            "Like" : "241",
+            "term": "5개월",
+            "period" : "32일",
+            "category": "공예/도자",
+            "Like" : "200",
         },
         {
             "classIdx": "2",
@@ -34,12 +35,13 @@
             "img" : " ",
             "price": "30500",
             "difficulty": "하",
-            "term": "14일",
+            "term": "2개월",
+            "period" : "14일",
             "category": "공예/반지",
             "Like" : "143",
         },
     ]
-}      
+}   
 
 
 ```
