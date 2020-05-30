@@ -42,4 +42,5 @@
 
 * wirteIdx : 인덱스
 * explain : 회사이름
+* Like : 좋아요
 * img : 이미지 주소
