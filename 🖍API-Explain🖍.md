@@ -7,3 +7,7 @@
 ### 추천 작품
 
 * [```/recommand/work```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FrecommandAPI) - 추천 작품
+
+### 실시간
+
+* [```/live```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FliveAPI) - 실시간
