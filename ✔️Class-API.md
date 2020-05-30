@@ -42,3 +42,13 @@
     ]
 }
 ```
+
+* classIdx : 클래스 인덱스
+* name : 클래스 이름
+* img : 이미지 주소
+* price : 가격
+* difficulty : 난이도
+* term : 기간
+* remain : 남은기간
+* category : 카테고리
+* Like : 좋아요
