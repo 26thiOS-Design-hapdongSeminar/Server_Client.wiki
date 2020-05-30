@@ -7,14 +7,6 @@
 | GET    | class/recommand| 추천클래스|
 
 
-### ㅤ
-## Request Header
-
-```json
-{
-    "Content-Type": "application/json"
-}
-```
 
 #### ㅤ
 ## Response
