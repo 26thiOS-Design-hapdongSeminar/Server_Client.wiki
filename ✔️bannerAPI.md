@@ -31,5 +31,5 @@
     ]
 }
 ```
-* wirteIdx : 인덱스
+* writeIdx : 인덱스
 * img : 배너 이미지 주소
