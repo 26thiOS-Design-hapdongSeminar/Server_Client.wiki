@@ -36,3 +36,10 @@
     ]
 }
 ```
+
+* liveIdx : 인덱스
+* name : 실시간 클래스 이름
+* img : 이미지 주소
+* price : 가격
+* explain : 회사이름
+* Like : 좋아요
