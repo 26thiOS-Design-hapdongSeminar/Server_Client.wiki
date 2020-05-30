@@ -4,7 +4,7 @@
 
 * [```/class/recommand```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FClass-API) - 추천클래스
 
-### 추천 작품
+### 상품
 
 * [```/product/recommand```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FrecommandAPI) - 추천 작품
 
