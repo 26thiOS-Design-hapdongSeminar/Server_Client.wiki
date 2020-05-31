@@ -40,7 +40,7 @@
 }
 ```
 
-* wirteIdx : 인덱스
-* explain : 회사이름
+* writeIdx : 인덱스
+* explain : 설명
 * Like : 좋아요
 * img : 이미지 주소
