@@ -10,7 +10,7 @@
 
 ### 상품
 
-* [```/product/recommand```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FrecommandAPI)
+* [```/product```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FrecommandAPI)
 
 
 ### 인기 작가
