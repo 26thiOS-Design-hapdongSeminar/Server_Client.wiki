@@ -70,7 +70,7 @@
 ```
 
 * recommandIdx : 인덱스
-* name : 실시간 클래스 이름
+* name : 추천작품 이름
 * img : 이미지 주소
 * price : 가격
 * explain : 설명
@@ -147,8 +147,8 @@
 ```
 
 * liveIdx : 인덱스
-* name : 실시간 클래스 이름
+* name : 실시간 구매 작품이름
 * img : 이미지 주소
 * price : 가격
-* explain : 회사이름
+* explain : 설명
 * Like : 좋아요
