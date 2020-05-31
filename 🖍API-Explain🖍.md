@@ -15,4 +15,4 @@
 
 ### 인기 작가
 
-* [```/popular/write```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/WriteAPI)
+* [```/popular/write```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FwriteAPI)
