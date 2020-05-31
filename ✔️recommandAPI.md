@@ -32,39 +32,7 @@
             "price": "7400",
             "explain" : "코쿠모노", 
             "Like" : "143",
-        },
-        {
-            "recommandIdx": "3",
-            "name": "결혼 청첩장 액자",
-            "img" : "https://image.idus.com/image/files/59d324f9b8374f9797f51b4f8bdbe750_1440.png",
-            "price": "35000",
-            "explain" : "담야캘리그라피", 
-            "Like" : "451",
-        },
-        {
-            "recommandIdx": "4",
-            "name": "청춘목장 목장애 수제요거트",
-            "img" : "https://image.idus.com/image/files/a4d159efde754e78afd606bc61cee38f_1440.jpg",
-            "price": "1900",
-            "explain" : "청충목장", 
-            "Like" : "135",
-        },
-        {
-            "recommandIdx": "5",
-            "name": "케이크캔틀 로투스 캔틀 생일선물",
-            "img" : "https://image.idus.com/image/files/42ee7e3572374709a8c56f57853570e0_1440.jpg",
-            "price": "17000",
-            "explain" : "우주라이트 캔들", 
-            "Like" : "132",
-        },
-        {
-            "recommandIdx": "6",
-            "name": "상큼 과일 수세미",
-            "img" : "https://image.idus.com/image/files/5b29ab45c8c749ebb7bedcaf49dca9de_1440.png",
-            "price": "4500",
-            "explain" : "슬로팅", 
-            "Like" : "219",
-        },
+        },    
     ]
 }
 ```
@@ -110,38 +78,6 @@
             "explain": "오키프스튜디오",
             "Like" : "300",
         },
-        {
-            "liveIdx": "3",
-            "name": "마크라메 터키석 팔찌",
-            "img" : "https://image.idus.com/image/files/e070877142e24955a1fad8416b9139fa_1440.jpg",
-            "price": "15000",
-            "explain": "에이노트",
-            "Like" : "231",
-        },
-        {
-            "liveIdx": "4",
-            "name": "하트 유리 찻잔 & 커피잔",
-            "img" : "https://image.idus.com/image/files/deb87c0937244569819d941bd739e566_1440.png",
-            "price": "12000",
-            "explain": "오키프스튜디오",
-            "Like" : "125",
-        },
-        {
-            "liveIdx": "5",
-            "name": "1+1 폰케이스",
-            "img" : "https://image.idus.com/image/files/4409238ee1b94596897d02c37b4fff97_1440.jpg",
-            "price": "5900",
-            "explain": "룬룬",
-            "Like" : "251",
-        },
-        {
-            "liveIdx": "6",
-            "name": "디큐저 커플선물",
-            "img" : "https://image.idus.com/image/files/bcdaec8bd49d45bf9a9a4fe029a89b0f_1440.jpg",
-            "price": "15900",
-            "explain": "유얼어데이",
-            "Like" : "140",
-        },
     ]
 }
 ```
@@ -152,3 +88,47 @@
 * price : 가격
 * explain : 설명
 * Like : 좋아요
+
+
+---
+### ㅤ
+
+| 메소드 | 경로                                        | 설명      |
+| ------ | ------------------------------------------- | --------- |
+| GET    | /class/review| 구매 후기|
+
+
+#### ㅤ
+## Response
+
+### < Success >
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "진행중인 클래스 조회 성공",
+    "data": [
+        {
+            "reviewIdx" : "1",
+            "classIdx" : "1",
+            "nickName" : "다 괜찮을거야",
+            "img" : "https://image.idus.com/image/files/7591d39c8f4742eebbb251185dfa340d_1440.jpg",
+            "className" : "여름용 쿨~ 청정마스크",
+            "mainText" : "작가님 작업도 빠르게 요청사항도 다 반영해주셔서 감사합니다 애들 꺼 사이즈 안 맞음 어쩌나 햇는데 아주 딱이네요.더운 여름에 에어메쉬로 된 마스크 쓰니 시원합니다.",
+        },
+        {
+            "reviewIdx" : "2",
+            "classIdx" : "2",
+            "nickName" : "김성엽",
+            "img" : "https://image.idus.com/image/files/03f47335b7b84fdba3a5a37ff911c01c_1440.jpg",
+            "className" : "라이트 스마트폰 장지갑",
+            "mainText" : "블랙 색상 구매해서 사용하고 있는데 안에 수납공간도 넉넉해서 영수증 잔뜩 넣고도 인감도장이나 핸드폰도 잘 들어가요.",
+        },
+    ]
+}
+```
+
+* reviewIdx : 리뷰인덱스
+* classIdx : 클래스인덱스
+* nickName : 작성자 닉네임
+* mainText : 후기 본문
