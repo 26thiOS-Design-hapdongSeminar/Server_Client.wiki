@@ -23,7 +23,8 @@
             "img" : "https://image.idus.com/image/files/325e2056c0d3414e938844f3d1ab7fca_1440.jpg",
             "price": "24000",
             "difficulty": "하",
-            "term": "10일",
+            "term" : "2개월",
+            "remain": "10일",
             "category": "뷰티",
             "Like" : "113"
         },
@@ -33,7 +34,8 @@
             "img" : "https://image.idus.com/image/files/194c225c8d714a388e84188a6dc857ab_1440.jpg",
             "price": "52000",
             "difficulty": "하",
-            "term": "15일",
+            "term" : "3개월",
+            "remain": "15일",
             "category": "체험 및 기타",
             "Like" : "521"
         },
@@ -43,7 +45,8 @@
             "img" : "https://image.idus.com/image/files/79d3bb1e67af485eac0356729fd49887_1440.jpg",
             "price": "65000",
             "difficulty": "중",
-            "term": "19일",
+            "term" : "4개월",
+            "remain": "19일",
             "category": "플라워",
             "Like" : "124"
         },
@@ -53,7 +56,8 @@
             "img" : "https://image.idus.com/image/files/d088163684114de4afd89d6e67ac3957_1440.jpg",
             "price": "36000",
             "difficulty": "중",
-            "term": "8일",
+            "term" : "2개월",
+            "remain": "8일",
             "category": "공예",
             "Like" : "90"
         },
@@ -63,7 +67,8 @@
             "img" : "https://image.idus.com/image/files/81c5801dd1f0478faa6845b2d848bbaf_1440.png",
             "price": "29000",
             "difficulty": "하",
-            "term": "23일",
+            "term" : "3개월",
+            "remain": "23일",
             "category": "체험 및 기타",
             "Like" : "332"
         },
@@ -73,7 +78,8 @@
             "img" : "https://image.idus.com/image/files/b3f30dbf770740f38fcf9823c1da8239_1440.jpg",
             "price": "47000",
             "difficulty": "중",
-            "term": "5일",
+            "term" : "2개월",
+            "remain": "5일",
             "category": "요리",
             "Like" : "412"
         },
@@ -83,7 +89,8 @@
             "img" : "https://image.idus.com/image/files/71de40b38f024655bb9e17d5237b4324_1440.jpg",
             "price": "32000",
             "difficulty": "중",
-            "term": "32일",
+            "term" : "4개월",
+            "remain": "32일",
             "category": "미술",
             "Like" : "355"
         },
