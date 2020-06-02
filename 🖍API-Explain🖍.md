@@ -2,7 +2,7 @@
 
 ### 배너
 
-* [```/banner```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FbannerAPI) 
+* [```/banner```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FbannerAPI) - 배너
 
 ### 클래스
 
