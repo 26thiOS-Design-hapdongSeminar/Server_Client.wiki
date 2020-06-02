@@ -14,7 +14,10 @@
 
 ### 상품
 
-* [```/product```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FproductAPI)
+* [```/product/recommend```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FproductAPI) - 추천 작품
+
+* [```/product/live```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FproductAPI) - 실시간
+
 
 
 ### 인기 작가
