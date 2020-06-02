@@ -6,7 +6,11 @@
 
 ### 클래스
 
-* [```/class```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FClass-API)
+* [```/class/recommend```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FClass-API) - 추천 클래스
+
+* [```/class/progress/popular```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FClass-API) - 진행중인 클래스(인기)
+
+* [```/class/review```](https://github.com/26thiOS-Design-hapdongSeminar/Server_Client/wiki/%E2%9C%94%EF%B8%8FClass-API) - 클래스 리뷰
 
 ### 상품
 
