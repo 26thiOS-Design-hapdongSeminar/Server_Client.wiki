@@ -108,3 +108,60 @@
 * Like : 좋아요
 
 
+---
+### ㅤ
+
+| 메소드 | 경로                                        | 설명      |
+| ------ | ------------------------------------------- | --------- |
+| GET    | /class/progress/popular| 진행중인 클래스|
+
+
+#### ㅤ
+## Response
+
+### < Success >
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "클래스 조회 성공",
+    "data": [
+        {
+            "classIdx": 2,
+            "name": "강아지 수제간식 케이크만들기",
+            "img": "https://image.idus.com/image/files/194c225c8d714a388e84188a6dc857ab_1440.jpg",
+            "price": 52000,
+            "difficulty": "하",
+            "term": 3,
+            "remain": 15,
+            "category": "체험 및 기타",
+            "progressIdx": 1,
+            "status": "p"
+        },
+        {
+            "classIdx": 1,
+            "name": "나만의 세안/바디 비누만들기",
+            "img": "https://image.idus.com/image/files/325e2056c0d3414e938844f3d1ab7fca_1440.jpg",
+            "price": 24000,
+            "difficulty": "하",
+            "term": 2,
+            "remain": 10,
+            "category": "뷰티",
+            "progressIdx": 2,
+            "status": "p"
+        },
+        {
+            "classIdx": 3,
+            "name": "꽃다발or꽃바구니 원데이클래스",
+            "img": "https://image.idus.com/image/files/79d3bb1e67af485eac0356729fd49887_1440.jpg",
+            "price": 65000,
+            "difficulty": "중",
+            "term": 4,
+            "remain": 19,
+            "category": "플라워",
+            "progressIdx": 3,
+            "status": "p"
+        },
+    ]
+}
+```
